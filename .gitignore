@@ -1,0 +1,9 @@
+# Ignore Node modules
+node_modules
+
+node_modules/
+.env
+.DS_Store
+.idea/
+.vscode/
+.gitlab-ci.yml
