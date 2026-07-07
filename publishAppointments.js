@@ -1,7 +1,7 @@
 module.exports = { testFunction }
 const Booking = require('./models/booking')
-const publisher = require('../booking-management/publisher')
-const Office = require('../booking-management/models/dentistOffice')
+const publisher = require('./publisher')
+const Office = require('./models/dentistOffice')
 
 // This filter will check the availability, similarly to the booking appointment
 async function testFunction (topic, message) {

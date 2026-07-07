@@ -1,6 +1,6 @@
 require('dotenv').config()
 const mqtt = require('mqtt')
-const subscriber = require('../booking-management/subscriber')
+const subscriber = require('./subscriber')
 const host = 'broker.emqx.io'
 const port = '1883'
 const clientId = `mqtt_${Math.random().toString(16).slice(3)}`
@@ -12,7 +12,7 @@ const client = mqtt.connect(connectUrl, {
   connectTimeout: 4000,
   reconnectPeriod: 1000
 })
-// const dentistOffices = require('../booking-management/models/dentistOffice')
+// const dentistOffices = require('./models/dentistOffice')
 
 // Set up default mongoose connection
 const mongoURI = process.env.MONGODB_URI

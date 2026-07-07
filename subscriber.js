@@ -2,12 +2,12 @@ module.exports = { subscribeTopic }
 
 const mqtt = require('mqtt')
 const clientId = `mqtt_${Math.random().toString(16).slice(3)}`
-const pipeBooking = require('../booking-management/Filter/filterBooking')
-const pipeAppointment = require('../booking-management/Filter/filterAppointment')
-const pipeDentist = require('../booking-management/Filter/filterDentist')
-const pipeOffice = require('../booking-management/Filter/filterOffice')
-const timeAppointments = require('../booking-management/publishAppointments')
-const addNewDentist = require('../booking-management/addDentist')
+const pipeBooking = require('./Filter/filterBooking')
+const pipeAppointment = require('./Filter/filterAppointment')
+const pipeDentist = require('./Filter/filterDentist')
+const pipeOffice = require('./Filter/filterOffice')
+const timeAppointments = require('./publishAppointments')
+const addNewDentist = require('./addDentist')
 const CircuitBreaker = require('opossum')
 let myFuncCalls = 0
 
